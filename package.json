@@ -1,0 +1,16 @@
+{
+  "name": "animal-sanctuary-portfolio",
+  "version": "1.0.0",
+  "description": "Animal Sanctuary Portfolio Website",
+  "scripts": {
+    "dev": "npx live-server --port=3000 --open=/index.html",
+    "start": "npx live-server --port=3000 --open=/index.html"
+  },
+  "keywords": ["animal", "sanctuary", "portfolio"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
+
